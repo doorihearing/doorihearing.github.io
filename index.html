@@ -603,6 +603,10 @@ tr.is-pop td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
 .footer__addr{line-height:1.85;color:rgba(255,255,255,.6);font-size:13.5px}
 .footer__addr a{color:rgba(255,255,255,.82);font-weight:600}
 .footer__addr a:hover{color:#fff}
+.footer__biz{margin-top:14px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 0;font-size:12.6px;line-height:1.7;color:rgba(255,255,255,.44);font-variant-numeric:tabular-nums}
+.footer__biz span{display:inline-flex;align-items:baseline;gap:5px}
+.footer__biz span+span::before{content:"·";margin:0 9px;color:rgba(255,255,255,.22)}
+.footer__biz b{font-weight:600;color:rgba(255,255,255,.72);letter-spacing:.01em}
 .footer__nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
 .footer__nav a{font-size:14px;color:rgba(255,255,255,.68)}
 .footer__nav a:hover{color:#fff}
@@ -1333,6 +1337,12 @@ tr.is-pop td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
         <p class="footer__addr">
           부산광역시 부산진구 황령대로 13, 한라시그마 206호 (상공회의소 맞은편 · 범내골역 도보 3분)<br>
           <a href="tel:01049333258">010-4933-3258</a> · <a href="tel:01094084827">010-9408-4827</a>
+        </p>
+        <p class="footer__biz">
+          <span>상호 <b>두리보청기</b></span>
+          <span>대표 <b>이영주</b></span>
+          <span>사업자등록번호 <b>415-09-68923</b></span>
+          <span>의료기기판매업 신고번호 <b>제2025-3290024-00088호</b></span>
         </p>
       </div>
       <nav class="footer__nav" aria-label="바닥글 메뉴">
