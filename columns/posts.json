@@ -1,0 +1,28 @@
+{
+  "site": "https://doorihearing.github.io",
+  "columns_url": "https://doorihearing.github.io/columns/",
+  "generated_by": "scripts/publish_column.py",
+  "count": 1,
+  "posts": [
+    {
+      "slug": "2026-12-04-busan-hearing-aid-guide",
+      "title": "부산 보청기, 가격부터 확인하세요 — 정찰제·무료 청력검사·1주일 무료체험",
+      "date": "2026-12-04",
+      "time": "00:30",
+      "category": "보청기 첫걸음",
+      "summary": "부산에서 보청기를 처음 알아볼 때 먼저 확인할 세 가지는 가격, 청력검사, 그리고 체험입니다. 정찰제가 왜 필요한지, 검사에서 무엇을 보는지, 1주일 무료체험 동안 무엇을 확인해야 하는지 두리보청기가 순서대로 정리했습니다.",
+      "image": "assets/devices.jpg",
+      "image_alt": "밝은 회색 바닥 위에 나란히 놓인 한 쌍의 귀걸이형 보청기",
+      "tags": [
+        "부산 보청기",
+        "범내골 보청기",
+        "보청기 가격",
+        "무료 청력검사",
+        "보청기 무료체험"
+      ],
+      "reading_minutes": 7,
+      "url": "https://doorihearing.github.io/columns/2026-12-04-busan-hearing-aid-guide.html",
+      "file": "columns/2026-12-04-busan-hearing-aid-guide.html"
+    }
+  ]
+}

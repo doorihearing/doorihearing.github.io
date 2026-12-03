@@ -6,12 +6,31 @@
 ## 구성
 
 ```
-index.html                     페이지 전체 (CSS·JS 인라인)
+index.html                     메인 페이지 (스타일은 assets/site.css)
+assets/site.css                공통 디자인 (색상·폰트·해더·푸터·버튼)
+assets/column.css              칼럼 게시판 전용 스타일
+assets/site.js                 공통 동작 (모바일 메뉴·스크롤·등장 애니메이션)
+assets/columns.js              칼럼 목록의 카테고리 필터·더 보기
 assets/hero.jpg                히어로 — 보청기를 착용한 어머니와 자녀
 assets/consult.jpg             상담 장면 (왜 두리보청기)
 assets/devices.jpg             보청기 제품 (정찰 가격표)
 assets/test.jpg                청력검사 장면 (무료체험)
 fonts/PretendardVariable.woff2 Pretendard 가변 폰트 (SIL OFL 1.1)
+columns/posts/*.md             칼럼 원고 (front matter + 본문)
+columns/*.html                 칼럼 본문·목록 페이지 (생성물 — 직접 수정 금지)
+columns/posts.json             칼럼 목록 데이터 (생성물)
+scripts/publish_column.py      칼럼 게시판 생성 스크립트
+scripts/README.md              칼럼 발행 방법
+```
+
+### 칼럼 게시판
+
+칼럼은 마크다운으로 쓰고 스크립트로 발행합니다. 자세한 절차는 [`scripts/README.md`](scripts/README.md).
+
+```bash
+python3 scripts/publish_column.py new --slug 2026-12-05-... --title "..."   # 원고 뼈대
+python3 scripts/publish_column.py build                                    # HTML·목록·사이트맵 생성
+python3 scripts/publish_column.py check                                    # 최신 상태 확인
 ```
 
 ## 여는 방법 / 올리는 방법
