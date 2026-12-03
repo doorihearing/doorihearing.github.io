@@ -2,8 +2,28 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 1,
+  "count": 2,
   "posts": [
+    {
+      "slug": "2026-12-04-hearing-test-result-reading",
+      "title": "청력검사 결과지 보는 법 — 데시벨(dB)·주파수 기준과 난청 단계별 보청기 상담 포인트",
+      "date": "2026-12-04",
+      "time": "07:00",
+      "category": "청력·난청 상식",
+      "summary": "청력검사 결과지를 처음 받으면 그래프와 숫자만 가득해 어디부터 봐야 할지 모릅니다. 빨간 동그라미와 파란 엑스가 무슨 뜻인지, 세로축 데시벨(dB)과 가로축 주파수(Hz)를 어떻게 읽는지, 난청 단계별로 상담에서 무엇을 확인해야 하는지 두리보청기가 순서대로 정리했습니다.",
+      "image": "assets/columns/2026-12-04-07/1204-01-cover.jpg",
+      "image_alt": "청력검사실 유리창 너머로 헤드폰을 쓰고 검사를 받는 어르신과 검사 장비",
+      "tags": [
+        "부산 보청기",
+        "범내골 보청기",
+        "청력검사",
+        "난청 기준",
+        "청력검사 결과지"
+      ],
+      "reading_minutes": 10,
+      "url": "https://doorihearing.github.io/columns/2026-12-04-hearing-test-result-reading.html",
+      "file": "columns/2026-12-04-hearing-test-result-reading.html"
+    },
     {
       "slug": "2026-12-04-busan-hearing-aid-guide",
       "title": "부산 보청기, 가격부터 확인하세요 — 정찰제·무료 청력검사·1주일 무료체험",
