@@ -243,8 +243,11 @@ def render_table(rows, asset_prefix):
     out.append("</tr></thead><tbody>")
     for row in body_rows:
         out.append("<tr>")
-        for c in row:
-            out.append("<td>%s</td>" % inline(c, asset_prefix))
+        for i, c in enumerate(row):
+            label = head[i] if 0 < i < len(head) else ""
+            out.append(
+                '<td data-label="%s">%s</td>' % (html.escape(label, quote=True), inline(c, asset_prefix))
+            )
         out.append("</tr>")
     out.append("</tbody></table></div>")
     return "".join(out)
