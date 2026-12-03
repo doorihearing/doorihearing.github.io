@@ -667,6 +667,15 @@ def build_article(post, prev_post, next_post, related):
             % (kind, p["slug"], label, html.escape(p["title"]))
         )
 
+    if prev_post or next_post:
+        pager_class = "pager" if (prev_post and next_post) else "pager pager--single"
+        pager_html = (
+            '<nav class="%s" aria-label="이전·다음 칼럼">\n        %s\n        %s\n      </nav>'
+            % (pager_class, pager_item(prev_post, "이전 칼럼", "prev"), pager_item(next_post, "다음 칼럼", "next"))
+        )
+    else:
+        pager_html = ""
+
     related_html = ""
     if related:
         cards = "\n        ".join(
@@ -742,10 +751,7 @@ def build_article(post, prev_post, next_post, related):
 {{BODY}}
       </div>
       {{AUTHOR}}
-      <nav class="pager" aria-label="이전·다음 칼럼">
-        {{PAGER_PREV}}
-        {{PAGER_NEXT}}
-      </nav>
+{{PAGER}}
       {{RELATED}}
     </div>
   </div>
@@ -775,8 +781,7 @@ def build_article(post, prev_post, next_post, related):
         "COVER": cover,
         "BODY": body_html,
         "AUTHOR": author_box("../"),
-        "PAGER_PREV": pager_item(prev_post, "이전 칼럼", "prev"),
-        "PAGER_NEXT": pager_item(next_post, "다음 칼럼", "next"),
+        "PAGER": pager_html,
         "RELATED": related_html,
         "FOOTER": footer_html("../"),
     }
