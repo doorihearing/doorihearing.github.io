@@ -2,8 +2,29 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 2,
+  "count": 3,
   "posts": [
+    {
+      "slug": "2026-12-04-hearing-aid-first-4-weeks",
+      "title": "보청기 처음 착용 4주 적응 가이드 — 울림·어색함 줄이는 1:1 피팅과 단계별 연습법",
+      "date": "2026-12-04",
+      "time": "13:00",
+      "category": "보청기 첫걸음",
+      "summary": "보청기를 처음 낀 첫날의 울림과 어색함은 대부분 정상입니다. 뇌가 새 소리에 적응하는 4주를 어떻게 보내면 좋은지, 1주·2주·3주·4주 단계별 착용 시간과 연습법, 폐쇄 효과와 하울링을 줄이는 피팅 조정, 1:1 맞춤 상담에서 확인할 체크리스트를 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-04-13/1204-13-01-cover.jpg",
+      "image_alt": "보청기를 낀 어머니와 아들이 식탁에 마주 앉아 웃으며 이야기하는 모습",
+      "tags": [
+        "부산 보청기",
+        "범내골 보청기",
+        "보청기 첫 착용",
+        "보청기 적응 기간",
+        "보청기 피팅",
+        "보청기 울림"
+      ],
+      "reading_minutes": 13,
+      "url": "https://doorihearing.github.io/columns/2026-12-04-hearing-aid-first-4-weeks.html",
+      "file": "columns/2026-12-04-hearing-aid-first-4-weeks.html"
+    },
     {
       "slug": "2026-12-04-hearing-test-result-reading",
       "title": "청력검사 결과지 보는 법 — 데시벨(dB)·주파수 기준과 난청 단계별 보청기 상담 포인트",
