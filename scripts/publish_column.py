@@ -392,7 +392,7 @@ def header_html(prefix):
     return """<div class="utility">
   <div class="wrap">
     <div class="utility__left">
-      <span class="utility__item">%(pin)s 부산 범내골 · 한라시그마 206호</span>
+      <span class="utility__item">%(pin)s 부산 서면·범내골 · 한라시그마 206호</span>
       <span class="utility__sep"></span>
       <span class="utility__item">포낙 · 유니트론 · 벨톤 정품 취급</span>
     </div>
@@ -822,14 +822,14 @@ def build_list_page(posts):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>보청기·난청 칼럼 | 두리보청기 부산 범내골</title>
-<meta name="description" content="부산 범내골 두리보청기가 직접 쓰는 보청기·난청 칼럼. 보청기 가격과 정찰제, 무료 청력검사, 1주일 무료체험, 관리법까지 구매 전에 궁금한 것을 정리했습니다.">
+<title>부산 보청기 · 서면 보청기 칼럼 | 두리보청기</title>
+<meta name="description" content="부산 보청기·서면 보청기 두리보청기(서면역 1정거장·범내골역 6번 출구)가 직접 쓰는 보청기·난청 칼럼. 보청기 가격과 정찰제, 무료 청력검사, 1주일 무료체험, 관리법까지 구매 전에 궁금한 것을 정리했습니다.">
 <meta name="theme-color" content="#0F2942">
 <link rel="canonical" href="{{SITE}}/columns/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="두리보청기">
-<meta property="og:title" content="보청기·난청 칼럼 | 두리보청기">
-<meta property="og:description" content="보청기 가격과 정찰제, 무료 청력검사, 1주일 무료체험까지 — 부산 범내골 두리보청기가 직접 정리한 칼럼.">
+<meta property="og:title" content="부산 보청기 · 서면 보청기 칼럼 | 두리보청기">
+<meta property="og:description" content="보청기 가격과 정찰제, 무료 청력검사, 1주일 무료체험까지 — 부산·서면 두리보청기가 직접 정리한 칼럼.">
 <meta property="og:url" content="{{SITE}}/columns/">
 <meta property="og:image" content="{{SITE}}/assets/hero.jpg">
 <meta property="og:locale" content="ko_KR">
@@ -842,7 +842,7 @@ def build_list_page(posts):
   "@type": "Blog",
   "name": "두리보청기 보청기·난청 칼럼",
   "url": "{{SITE}}/columns/",
-  "description": "부산 범내골 두리보청기가 직접 쓰는 보청기·난청 칼럼",
+  "description": "부산·서면 보청기 두리보청기가 직접 쓰는 보청기·난청 칼럼",
   "publisher": {"@type": "Organization", "name": "두리보청기", "url": "{{SITE}}/"},
   "inLanguage": "ko-KR"
 }
@@ -858,7 +858,7 @@ def build_list_page(posts):
       <div class="page-band__inner">
         <span class="eyebrow">Column</span>
         <h1>보청기 · 난청 칼럼</h1>
-        <p>가격과 정찰제, 청력검사, 무료체험, 관리법까지. 부산 범내골 두리보청기가 상담에서 자주 받는 질문을 글로 정리합니다.</p>
+        <p>가격과 정찰제, 청력검사, 무료체험, 관리법까지. 부산·서면 두리보청기(범내골역 6번 출구 도보 3분)가 상담에서 자주 받는 질문을 글로 정리합니다.</p>
       </div>
     </div>
   </div>
