@@ -2,8 +2,29 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 3,
+  "count": 4,
   "posts": [
+    {
+      "slug": "2026-12-04-busan-hearing-aid-subsidy-131",
+      "title": "부산·서면 보청기 정부지원금 최대 131만원 — 청각장애 등록부터 신청 절차·자부담금 총정리",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "category": "보청기 첫걸음",
+      "summary": "청각장애로 등록되면 보청기 값의 최대 131만원을 건강보험에서 지원받습니다. 다만 131만원이 한 번에 들어오는 것도, 난청이 있다고 자동으로 나오는 것도 아닙니다. 부산·서면에서 상담하실 때 가장 많이 갈리는 등록 기준과 순서, 처방·구입·검수·청구 절차, 제품 가격별 실제 자부담금을 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-04-19/1204-19-01-cover.jpg",
+      "image_alt": "부산 서면 보청기 상담 전, 서류와 안경이 놓인 책상 위에서 보청기를 손에 들고 살펴보는 모습",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "부산 보청기 정부지원금 131만원",
+        "청각장애 등록",
+        "보청기 자부담금",
+        "보청기 급여"
+      ],
+      "reading_minutes": 12,
+      "url": "https://doorihearing.github.io/columns/2026-12-04-busan-hearing-aid-subsidy-131.html",
+      "file": "columns/2026-12-04-busan-hearing-aid-subsidy-131.html"
+    },
     {
       "slug": "2026-12-04-hearing-aid-first-4-weeks",
       "title": "보청기 처음 착용 4주 적응 가이드 — 울림·어색함 줄이는 1:1 피팅과 단계별 연습법",
