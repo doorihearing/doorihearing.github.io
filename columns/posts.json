@@ -2,8 +2,32 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 7,
+  "count": 8,
   "posts": [
+    {
+      "slug": "2026-12-06-busan-hearing-aid-one-vs-both",
+      "title": "부산·서면 보청기 한쪽 vs 양쪽 착용 비교 — 가격 부담 줄이려 한쪽만 꼈을 때 생기는 청력·대화 차이",
+      "date": "2026-12-06",
+      "time": "07:00",
+      "category": "보청기 첫걸음",
+      "summary": "보청기 값이 부담돼 한쪽만 맞추는 분들이 많습니다. 처음 지출은 줄지만 방향감, 소음 속 말소리, 안 쓰는 귀의 자극, 하루의 피로까지 네 가지가 함께 달라집니다. 부산·서면 상담에서 실제로 갈리는 지점과 한쪽부터 시작해도 되는 예외, 같은 예산으로 양쪽을 맞추는 방법, 1주일 무료체험으로 직접 비교하는 순서를 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-06-07/1206-07-01-cover.jpg",
+      "image_alt": "거실 소파에 마주 앉아 이야기하는 어르신 부부, 남편의 귀 뒤로 작은 보청기가 보인다",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "보청기 양쪽 착용",
+        "보청기 한쪽 가격",
+        "보청기 가격",
+        "양이 피팅",
+        "투명 정찰제",
+        "범내골 보청기",
+        "부산진구 보청기"
+      ],
+      "reading_minutes": 13,
+      "url": "https://doorihearing.github.io/columns/2026-12-06-busan-hearing-aid-one-vs-both.html",
+      "file": "columns/2026-12-06-busan-hearing-aid-one-vs-both.html"
+    },
     {
       "slug": "2026-12-05-busan-parents-hearing-aid-trial-checklist",
       "title": "부산·서면 부모님 보청기 무료체험 — 구매 전 집·식당·TV에서 꼭 확인하는 1주일 체크리스트",
