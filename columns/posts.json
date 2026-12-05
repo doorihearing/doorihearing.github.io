@@ -2,8 +2,30 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 5,
+  "count": 6,
   "posts": [
+    {
+      "slug": "2026-12-05-busan-hearing-aid-rechargeable-vs-battery",
+      "title": "부산·서면 보청기 충전식 vs 배터리식 — 부모님 손 감각·유지비·생활 패턴별 선택 기준",
+      "date": "2026-12-05",
+      "time": "13:00",
+      "category": "보청기 첫걸음",
+      "summary": "부모님 보청기를 고를 때 \"충전식이 좋아요, 배터리식이 좋아요\"는 절반만 맞는 질문입니다. 두 방식은 소리 성능이 아니라 전원을 넣는 방법이 다를 뿐이고, 결정은 손 감각과 생활 패턴이 합니다. 포낙·유니트론·벨톤 세 브랜드가 모두 두 방식을 갖춘 이유, 손 떨림·시력·외출 습관별 기준, 3년 유지비 계산과 관리법까지 부산·서면 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-05-13/1205-13-01-cover.jpg",
+      "image_alt": "네이비 천 위에서 뚜껑이 열린 충전 케이스에 보청기가 거치된 모습, 부드러운 창가 빛",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "충전식 보청기",
+        "배터리식 보청기",
+        "부모님 보청기 추천",
+        "보청기 배터리 교체",
+        "범내골 보청기"
+      ],
+      "reading_minutes": 13,
+      "url": "https://doorihearing.github.io/columns/2026-12-05-busan-hearing-aid-rechargeable-vs-battery.html",
+      "file": "columns/2026-12-05-busan-hearing-aid-rechargeable-vs-battery.html"
+    },
     {
       "slug": "2026-12-05-busan-hearing-aid-refitting",
       "title": "부산·서면 보청기 재조정 — 타센터 보청기가 울리고 말소리가 뭉개질 때 1:1 재피팅 기준",
