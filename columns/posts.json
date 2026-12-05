@@ -2,8 +2,30 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 6,
+  "count": 7,
   "posts": [
+    {
+      "slug": "2026-12-05-busan-parents-hearing-aid-trial-checklist",
+      "title": "부산·서면 부모님 보청기 무료체험 — 구매 전 집·식당·TV에서 꼭 확인하는 1주일 체크리스트",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "category": "보청기 첫걸음",
+      "summary": "매장에서 10분 들어본 소리와 부모님이 하루를 사는 집·식당·전화 속 소리는 다릅니다. 그래서 부산·서면에서 부모님 보청기를 알아보실 때는 1주일 무료체험으로 실생활을 먼저 확인하시는 편이 안전합니다. 체험 전에 챙길 것, TV·식당·전화·가족 대화 네 가지 체크포인트, 하루 한 줄 기록법, 일주일 뒤 조정과 교체를 가르는 판단 기준까지 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-05-19/1205-19-01-cover.jpg",
+      "image_alt": "거실 소파에 나란히 앉아 이야기하는 어르신 부부, 남편의 귀에는 작은 보청기가 보이고 뒤편 TV가 흐릿하게 잡혀 있다",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "부모님 보청기",
+        "보청기 1주일 무료체험",
+        "무료 청력검사",
+        "투명 정찰제",
+        "범내골 보청기"
+      ],
+      "reading_minutes": 15,
+      "url": "https://doorihearing.github.io/columns/2026-12-05-busan-parents-hearing-aid-trial-checklist.html",
+      "file": "columns/2026-12-05-busan-parents-hearing-aid-trial-checklist.html"
+    },
     {
       "slug": "2026-12-05-busan-hearing-aid-rechargeable-vs-battery",
       "title": "부산·서면 보청기 충전식 vs 배터리식 — 부모님 손 감각·유지비·생활 패턴별 선택 기준",
