@@ -2,8 +2,37 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 10,
+  "count": 11,
   "posts": [
+    {
+      "slug": "2026-12-07-busan-hearing-aid-in-ear-vs-open-fit",
+      "title": "부산·서면 보청기 귓속형(초소형) vs 오픈형(귀걸이형) — 눈에 잘 안 띄는 모양과 말소리 선명도, 어느 쪽이 맞을까",
+      "date": "2026-12-07",
+      "time": "07:00",
+      "category": "보청기 첫걸음",
+      "summary": "보청기 상담에서 가장 많이 갈리는 선택이 귓속형(초소형)과 오픈형(귀걸이형)입니다. 외관 노출, 자기 목소리 울림, 충전·블루투스, 습기·귀지, 적응 범위까지 여섯 항목으로 나눠 비교하고, 귀 모양과 청력·생활 습관으로 마지막 선택을 가르는 기준과 1주일 무료체험으로 직접 비교하는 순서를 부산·서면 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-07-07/1207-07-01-cover.jpg",
+      "image_alt": "밝은 상담실에서 귓속형 보청기를 귀에 넣어 보는 어르신과 상담사, 탁자 위에 초소형 보청기와 오픈형 보청기가 놓여 있다",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "귓속형 보청기",
+        "오픈형 보청기",
+        "초소형 보청기",
+        "보청기 종류",
+        "보청기 착용감",
+        "보청기 추천",
+        "보청기 무료체험",
+        "범내골 보청기",
+        "부산진구 보청기",
+        "포낙 보청기",
+        "유니트론 보청기",
+        "벨톤 보청기"
+      ],
+      "reading_minutes": 14,
+      "url": "https://doorihearing.github.io/columns/2026-12-07-busan-hearing-aid-in-ear-vs-open-fit.html",
+      "file": "columns/2026-12-07-busan-hearing-aid-in-ear-vs-open-fit.html"
+    },
     {
       "slug": "2026-12-06-busan-hearing-aid-moisture-wax-care",
       "title": "부산·서면 보청기 습기·귀지 관리법 — 소리가 갑자기 작아지거나 끊길 때 집에서 확인하는 5분 점검",
