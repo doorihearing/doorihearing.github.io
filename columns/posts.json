@@ -2,8 +2,37 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 9,
+  "count": 10,
   "posts": [
+    {
+      "slug": "2026-12-06-busan-hearing-aid-moisture-wax-care",
+      "title": "부산·서면 보청기 습기·귀지 관리법 — 소리가 갑자기 작아지거나 끊길 때 집에서 확인하는 5분 점검",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "category": "보청기 관리·AS",
+      "summary": "부산·서면 보청기 상담에서 가장 잦은 불편은 갑자기 소리가 작아지는 것입니다. 귀지 필터와 습기, 접점을 집에서 5분 만에 확인하는 순서와 매일 밤 3분 관리 루틴, 겨울·장마철 습기 예방법, 방문 점검 기준을 정리했습니다.",
+      "image": "assets/columns/2026-12-06-19/1206-19-01-cover.jpg",
+      "image_alt": "창가 나무 테이블 위 흰 천에 놓인 보청기와 제습 케이스, 청소용 솔과 귀지 필터",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "보청기 습기 제거",
+        "보청기 귀지 필터",
+        "보청기 소리 작아짐",
+        "보청기 점검",
+        "보청기 관리",
+        "겨울 보청기 관리",
+        "범내골 보청기",
+        "부산진구 보청기",
+        "포낙 보청기",
+        "유니트론 보청기",
+        "벨톤 보청기",
+        "두리보청기"
+      ],
+      "reading_minutes": 12,
+      "url": "https://doorihearing.github.io/columns/2026-12-06-busan-hearing-aid-moisture-wax-care.html",
+      "file": "columns/2026-12-06-busan-hearing-aid-moisture-wax-care.html"
+    },
     {
       "slug": "2026-12-06-busan-hearing-aid-three-brands",
       "title": "부산·서면 보청기 포낙·유니트론·벨톤 비교 — 내 귀와 생활환경·예산에 맞는 3대 브랜드 선택 기준",
