@@ -2,8 +2,37 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 11,
+  "count": 12,
   "posts": [
+    {
+      "slug": "2026-12-07-busan-tinnitus-hearing-aid",
+      "title": "부산·서면 이명 보청기 — 귀울림(이명)과 난청을 함께 관리해야 하는 이유와 무료체험 확인 포인트",
+      "date": "2026-12-07",
+      "time": "13:00",
+      "category": "청력·난청 상식",
+      "summary": "밤이나 조용한 곳에서 삐- 소리가 들리는 이명(귀울림)은 상당수가 청력 저하와 함께 나타납니다. 이명에도 종류가 있고 먼저 이비인후과 진료를 받아야 하는 신호가 따로 있습니다. 보청기가 주변 소리를 채워 이명을 덜 신경 쓰이게 하는 원리와 한계, 완화 소리·노치 테라피의 기대치, 정밀 순음·어음 청력검사와 1주일 무료체험으로 조용한 집·수면 전 환경에서 확인하는 체크포인트를 부산·서면 두리보청기가 정리했습니다.",
+      "image": "assets/columns/2026-12-07-13/1207-13-01-cover.jpg",
+      "image_alt": "늦은 저녁 거실 조명 아래 소파에 앉아 한 손으로 귀를 만지며 생각에 잠긴 60대 남성",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "부산 이명",
+        "서면 이명 보청기",
+        "귀울림",
+        "이명",
+        "이명 보청기",
+        "난청",
+        "범내골 보청기",
+        "부산진구 보청기",
+        "포낙 보청기",
+        "유니트론 보청기",
+        "벨톤 보청기",
+        "두리보청기"
+      ],
+      "reading_minutes": 14,
+      "url": "https://doorihearing.github.io/columns/2026-12-07-busan-tinnitus-hearing-aid.html",
+      "file": "columns/2026-12-07-busan-tinnitus-hearing-aid.html"
+    },
     {
       "slug": "2026-12-07-busan-hearing-aid-in-ear-vs-open-fit",
       "title": "부산·서면 보청기 귓속형(초소형) vs 오픈형(귀걸이형) — 눈에 잘 안 띄는 모양과 말소리 선명도, 어느 쪽이 맞을까",
