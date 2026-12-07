@@ -2,8 +2,37 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 12,
+  "count": 13,
   "posts": [
+    {
+      "slug": "2026-12-07-busan-hearing-aid-price-grades",
+      "title": "부산·서면 보청기 가격 비교 — 등급별 차이(채널·소음 억제·생활환경)와 투명 정찰제 고르는 기준",
+      "date": "2026-12-07",
+      "time": "19:00",
+      "category": "보청기 첫걸음",
+      "summary": "같은 브랜드, 같은 모델인데 매장마다 250만 원과 380만 원으로 갈리는 이유를 권장소비자가·포함 범위·판매 방식에서 짚고, 보급형·중급형·고급형을 가르는 세 가지 기술 축(채널·소음 억제·방향성, 말소리 분별·울림 제어, 블루투스·충전)을 정리했습니다. 부모님과 본인의 하루 생활반경으로 등급을 고르는 법, 가장 비싼 등급이 정답이 아닌 이유, 두리보청기 양이 기준 투명 정찰제 가격과 정부지원금 최대 131만 원 적용 구조, 1주일 무료체험으로 등급 차이를 직접 확인하는 방법까지 부산·서면 두리보청기가 안내합니다.",
+      "image": "assets/columns/2026-12-07-19/1207-19-01-cover.jpg",
+      "image_alt": "밝은 상담실에서 60대 부부가 가격 비교표를 함께 보며 손가락으로 짚고, 탁자 위 트레이에 보청기 두 개가 놓인 모습",
+      "tags": [
+        "부산 보청기 가격",
+        "서면 보청기 가격",
+        "부산 보청기",
+        "서면 보청기",
+        "범내골 보청기",
+        "부산진구 보청기",
+        "보청기 등급",
+        "보청기 정찰제",
+        "포낙 보청기",
+        "유니트론 보청기",
+        "벨톤 보청기",
+        "부산 무료 청력검사",
+        "보청기 무료체험",
+        "두리보청기"
+      ],
+      "reading_minutes": 15,
+      "url": "https://doorihearing.github.io/columns/2026-12-07-busan-hearing-aid-price-grades.html",
+      "file": "columns/2026-12-07-busan-hearing-aid-price-grades.html"
+    },
     {
       "slug": "2026-12-07-busan-tinnitus-hearing-aid",
       "title": "부산·서면 이명 보청기 — 귀울림(이명)과 난청을 함께 관리해야 하는 이유와 무료체험 확인 포인트",
