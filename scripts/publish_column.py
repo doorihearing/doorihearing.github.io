@@ -46,9 +46,7 @@ SITE_URL = "https://doorihearing.github.io"
 BRAND = "두리보청기"
 NICK = "부산 범내골"
 PHONE_1 = "010-4933-3258"
-PHONE_2 = "010-9408-4827"
 TEL_1 = "tel:01049333258"
-TEL_2 = "tel:01094084827"
 ADDRESS = "부산광역시 부산진구 황령대로 13, 한라시그마 206호"
 ADDRESS_NOTE = "상공회의소 맞은편 · 범내골역 6번 출구 도보 3분"
 HOURS = "매일 10:00 - 19:00"
@@ -439,7 +437,7 @@ def header_html(prefix):
     %(mob)s
     <div class="mobile-menu__foot">
       <a class="btn btn--gold btn--block" href="%(tel1)s">무료검사 예약 %(p1)s</a>
-      <p class="mobile-menu__phones">상담 <strong>%(p1)s</strong> · <strong>%(p2)s</strong></p>
+      <p class="mobile-menu__phones">상담 <strong>%(p1)s</strong></p>
     </div>
   </div>
 </header>
@@ -448,7 +446,6 @@ def header_html(prefix):
         "phone": ICON_PHONE,
         "phone_icon": ICON_PHONE,
         "p1": PHONE_1,
-        "p2": PHONE_2,
         "tel1": TEL_1,
         "trial": trial,
         "home": home,
@@ -475,7 +472,7 @@ def footer_html(prefix):
         </div>
         <p class="footer__addr">
           %(addr)s<br>
-          <a href="%(tel1)s">%(p1)s</a> · <a href="%(tel2)s">%(p2)s</a>
+          <a href="%(tel1)s">%(p1)s</a>
         </p>
         <p class="footer__biz">
           <span>상호 <b>두리보청기</b></span>
@@ -503,7 +500,7 @@ def footer_html(prefix):
 </footer>
 
 <div class="mobile-cta">
-  <a class="btn btn--line" href="%(tel2)s">
+  <a class="btn btn--line" href="%(tel1)s">
     %(phone_icon)s
     전화 상담
   </a>
@@ -513,9 +510,7 @@ def footer_html(prefix):
         "logo": LOGO_SVG,
         "addr": ADDRESS,
         "p1": PHONE_1,
-        "p2": PHONE_2,
         "tel1": TEL_1,
-        "tel2": TEL_2,
         "links": links,
         "col": col,
         "phone_icon": ICON_PHONE,
@@ -585,7 +580,6 @@ def author_box(prefix):
         </p>
         <div class="author-box__btns">
           <a class="btn btn--gold" href="%(tel1)s">%(icon)s %(p1)s</a>
-          <a class="btn btn--line" href="%(tel2)s">%(p2)s</a>
         </div>
       </aside>""" % {
         "logo": LOGO_SVG,
@@ -593,9 +587,7 @@ def author_box(prefix):
         "note": ADDRESS_NOTE,
         "hours": HOURS,
         "p1": PHONE_1,
-        "p2": PHONE_2,
         "tel1": TEL_1,
-        "tel2": TEL_2,
         "icon": ICON_PHONE,
     }
 
