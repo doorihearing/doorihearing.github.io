@@ -2,8 +2,37 @@
   "site": "https://doorihearing.github.io",
   "columns_url": "https://doorihearing.github.io/columns/",
   "generated_by": "scripts/publish_column.py",
-  "count": 18,
+  "count": 19,
   "posts": [
+    {
+      "slug": "2026-12-09-busan-parents-first-visit-checklist",
+      "title": "부산·서면 부모님 보청기 첫 방문 — 자녀분이 모시고 오기 전 미리 챙기실 4가지와 상담·체험 체크리스트",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "category": "보청기 첫걸음",
+      "summary": "부모님을 모시고 보청기 상담을 오는 날, 자녀분이 미리 챙기면 좋은 4가지(불편했던 일상 장면 메모, 기존 검사지·복지카드, 이비인후과를 먼저 가야 하는 네 가지 신호, 당일 30~40분 검사 흐름)와 상담실에서 함께 확인할 네 가지, 포낙·유니트론 정찰가격과 보청기 급여 기준, 1주일 무료체험 전에 정할 약속 세 가지를 순서대로 정리했습니다.",
+      "image": "assets/columns/2026-12-09-19/1209-19-01-cover.jpg",
+      "image_alt": "밝은 상담실에서 아들과 어머니가 보청기 상담을 받으며 편안하게 웃고 있는 장면",
+      "tags": [
+        "부산 보청기",
+        "서면 보청기",
+        "부모님 보청기",
+        "범내골 보청기",
+        "부산진구 보청기",
+        "범천동 보청기",
+        "무료 청력검사",
+        "1주일 무료체험",
+        "보청기 정찰제",
+        "포낙 보청기",
+        "유니트론 보청기",
+        "벨톤 보청기",
+        "보청기 급여",
+        "두리보청기"
+      ],
+      "reading_minutes": 15,
+      "url": "https://doorihearing.github.io/columns/2026-12-09-busan-parents-first-visit-checklist.html",
+      "file": "columns/2026-12-09-busan-parents-first-visit-checklist.html"
+    },
     {
       "slug": "2026-12-09-busan-hearing-in-noise-restaurant",
       "title": "부산·서면 보청기 소음 속 말소리 — 조용한 집에선 들리는데 식당·모임에서만 안 들리는 이유와 청력검사 확인법",
