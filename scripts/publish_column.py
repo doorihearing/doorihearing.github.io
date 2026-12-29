@@ -12,7 +12,8 @@
   - columns/index.html           칼럼 목록 페이지 (최신순 카드, 카테고리 필터, 더 보기)
   - columns/posts.json           목록 데이터 (다른 프로그램에서 읽기용)
   - index.html                   메인의 '보청기 · 난청 칼럼' 미리보기 (마커 사이만 교체)
-  - sitemap.xml                  메인 · /columns/ · 전체 칼럼 URL
+  - sitemap.xml                  메인 · /columns/ · 난청 체험 · 전체 칼럼 URL
+  - feed.xml                     RSS 2.0 피드 (난청 체험 + 최신 칼럼 30편, 본문 포함)
 
 사용법
   python3 scripts/publish_column.py build
@@ -50,7 +51,11 @@ TEL_1 = "tel:01049333258"
 ADDRESS = "부산광역시 부산진구 황령대로 13, 한라시그마 206호"
 ADDRESS_NOTE = "상공회의소 맞은편 · 범내골역 6번 출구 도보 3분"
 HOURS = "매일 10:00 - 19:00"
-FORBIDDEN = ["전문센터"]          # 별도 계약이 필요한 표현 — 사이트 전체에서 사용 금지
+FORBIDDEN = ["전문센터", "신기원", "010-9408-4827", "9408-4827", "8번 출구"]  # 고객 노출 금지 표현 — 사이트 전체에서 사용 금지
+SIMULATOR_URL = SITE_URL + "/simulator.html"
+FEED_PATH = "feed.xml"
+FEED_COUNT = 30
+FEED_SIMULATOR_DATE = "2026-12-29 22:30"
 PREVIEW_COUNT = 3
 PAGE_STEP = 9
 
@@ -147,7 +152,7 @@ def parse_post(path):
     for banned in FORBIDDEN:
         if banned in text_all:
             raise PostError(
-                "%s: '%s' 표현은 쓸 수 없습니다. '정품 취급' 또는 '1:1 맞춤 청력·보청기 상담'으로 바꿔 주세요."
+                "%s: '%s' 표현은 쓸 수 없습니다. '정품 취급' 또는 '1:1 맞춤 청력·보청기 상담'처럼 고객 노출 금지 표현을 바꿔 주세요."
                 % (path.name, banned)
             )
 
@@ -360,6 +365,7 @@ def nav_items(prefix, current="column"):
         items = [
             ("정찰가격표", base + "#price"),
             ("무료체험", base + "#trial"),
+            ("난청 체험", prefix + "simulator.html"),
             ("진행절차", base + "#process"),
             ("FAQ", base + "#faq"),
             ("칼럼", col),
@@ -369,6 +375,7 @@ def nav_items(prefix, current="column"):
         items = [
             ("정찰가격표", "#price"),
             ("무료체험", "#trial"),
+            ("난청 체험", "simulator.html"),
             ("진행절차", "#process"),
             ("FAQ", "#faq"),
             ("칼럼", "columns/"),
@@ -558,6 +565,17 @@ def card_html(post, link_prefix="", asset_prefix="", lazy=True):
     }
 
 
+def simulator_banner(prefix):
+    return """<aside class="sim-banner" aria-label="난청 체험 오디오 시뮬레이터">
+        <div class="sim-banner__body">
+          <span class="sim-banner__tag">🎧 10초 체험 · 난청 체험 오디오</span>
+          <p class="sim-banner__title">부모님께는 내 목소리가 이렇게 들립니다</p>
+          <p class="sim-banner__desc">‘정상 청력 · 60대 고주파 난청 · TV·가족모임 소음 속 난청’을 버튼 한 번으로 번갈아 들어보세요. 왜 “말소리는 들리는데 뜻을 못 알아듣겠다”고 하시는지 바로 이해됩니다.</p>
+        </div>
+        <a class="btn btn--gold sim-banner__btn" href="%ssimulator.html">난청 체험 해보기 →</a>
+      </aside>""" % prefix
+
+
 def author_box(prefix):
     return """<aside class="author-box">
         <div class="author-box__top">
@@ -692,6 +710,7 @@ def build_article(post, prev_post, next_post, related):
 <meta name="description" content="{{SUMMARY}}">
 <meta name="theme-color" content="#0F2942">
 <link rel="canonical" href="{{CANONICAL}}">
+<link rel="alternate" type="application/rss+xml" title="두리보청기 칼럼 RSS" href="https://doorihearing.github.io/feed.xml">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="두리보청기">
 <meta property="og:title" content="{{TITLE}}">
@@ -746,6 +765,7 @@ def build_article(post, prev_post, next_post, related):
 {{BODY}}
       </div>
       {{AUTHOR}}
+      {{SIM_BANNER}}
 {{PAGER}}
       {{RELATED}}
     </div>
@@ -776,6 +796,7 @@ def build_article(post, prev_post, next_post, related):
         "COVER": cover,
         "BODY": body_html,
         "AUTHOR": author_box("../"),
+        "SIM_BANNER": simulator_banner("../"),
         "PAGER": pager_html,
         "RELATED": related_html,
         "FOOTER": footer_html("../"),
@@ -921,6 +942,7 @@ def build_sitemap(posts):
     last = max([p["date"] for p in posts], default="2026-12-04")
     urls = [
         ("%s/" % SITE_URL, last, "weekly", "1.0"),
+        (SIMULATOR_URL, "2026-12-29", "weekly", "0.9"),
         ("%s/columns/" % SITE_URL, last, "daily", "0.8"),
     ]
     for p in posts:
@@ -964,6 +986,73 @@ def build_posts_json(posts):
     return json.dumps(data, ensure_ascii=False, indent=2) + "\n"
 
 
+def _rfc822(d):
+    days = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+    months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    return "%s, %02d %s %04d %02d:%02d:%02d +0900" % (
+        days[d.weekday()], d.day, months[d.month - 1], d.year, d.hour, d.minute, d.second
+    )
+
+
+def build_feed(posts):
+    """RSS 2.0 피드(feed.xml) — 난청 체험 페이지 + 최신 칼럼 30편 본문 전체."""
+    esc = lambda s: html.escape(s, quote=False)
+    sim_dt = dt.datetime.fromisoformat(FEED_SIMULATOR_DATE.replace(" ", "T") + ":00+09:00")
+    sim_title = "부모님 귀 난청 체험 오디오 — 내 목소리가 이렇게 들립니다"
+    sim_desc = (
+        "<p>‘정상 청력 · 60대 고주파 난청 · TV·가족모임 소음 속 난청’을 버튼 한 번으로 번갈아 들어보는 무료 난청 체험 시뮬레이터입니다. "
+        "설날 D-Day 1주일 무료체험 · TV 볼륨 체크리스트 · 프라이빗 2층 1인 예약실 · 포낙·유니트론·벨톤 정찰제 안내도 함께 담았습니다.</p>"
+        "<p><a href=\"%s\">난청 체험 해보기 →</a></p>" % SIMULATOR_URL
+    )
+
+    entries = [(
+        sim_dt,
+        "    <item>\n"
+        "      <title>%s</title>\n"
+        "      <link>%s</link>\n"
+        "      <guid isPermaLink=\"true\">%s</guid>\n"
+        "      <pubDate>%s</pubDate>\n"
+        "      <category>난청 체험</category>\n"
+        "      <description>%s</description>\n"
+        "    </item>" % (esc(sim_title), SIMULATOR_URL, SIMULATOR_URL, _rfc822(sim_dt), esc(sim_desc)),
+    )]
+
+    for p in posts[:FEED_COUNT]:
+        when = dt.datetime.fromisoformat("%sT%s:00+09:00" % (p["date"], p["time"]))
+        body_html = md_to_html(p["body_md"], asset_prefix=SITE_URL + "/")
+        entries.append((
+            when,
+            "    <item>\n"
+            "      <title>%s</title>\n"
+            "      <link>%s</link>\n"
+            "      <guid isPermaLink=\"true\">%s</guid>\n"
+            "      <pubDate>%s</pubDate>\n"
+            "      <category>%s</category>\n"
+            "      <description>%s</description>\n"
+            "    </item>" % (
+                esc(p["title"]), p["url"], p["url"], _rfc822(when),
+                esc(p["category"]), esc(body_html),
+            ),
+        ))
+
+    last_build = max(e[0] for e in entries)
+    parts = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+        "  <channel>",
+        "    <title>두리보청기 칼럼 · 부산·서면 보청기·난청 정보</title>",
+        "    <link>%s/</link>" % SITE_URL,
+        "    <description>부산 범내골 두리보청기가 전하는 부산·서면 보청기·난청·무료 청력검사·1주일 무료체험 정보입니다.</description>",
+        "    <language>ko-KR</language>",
+        "    <lastBuildDate>%s</lastBuildDate>" % _rfc822(last_build),
+        '    <atom:link href="%s/%s" rel="self" type="application/rss+xml" />' % (SITE_URL, FEED_PATH),
+    ]
+    parts.extend(e[1] for e in entries)
+    parts.append("  </channel>")
+    parts.append("</rss>\n")
+    return "\n".join(parts)
+
+
 def build_all():
     """{상대경로: 내용} 을 돌려준다."""
     posts = load_posts()
@@ -979,6 +1068,7 @@ def build_all():
     files["columns/posts.json"] = build_posts_json(posts)
     files["index.html"] = build_index(posts)
     files["sitemap.xml"] = build_sitemap(posts)
+    files[FEED_PATH] = build_feed(posts)
 
     # 글이 지워졌을 때 남은 HTML 정리 (생성물만; md 원본은 건드리지 않음)
     keep = {"columns/%s.html" % p["slug"] for p in posts}
