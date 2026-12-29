@@ -114,7 +114,7 @@ strong{font-weight:700}
 .brand__sub{font-size:9.5px;font-weight:700;letter-spacing:.22em;color:var(--muted);margin-top:4px;text-transform:uppercase}
 .nav__links{display:flex;align-items:center;gap:2px}
 .nav__links a{
-  display:inline-block;padding:10px 15px;border-radius:999px;
+  display:inline-block;padding:10px 13px;border-radius:999px;white-space:nowrap;
   font-size:15.5px;font-weight:600;color:#2B4156;letter-spacing:-.015em;
   transition:background .2s ease,color .2s ease;
 }
@@ -617,6 +617,10 @@ tr.is-pop td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
 }
 
 /* ---------- responsive ---------- */
+@media (max-width:1240px){
+  .nav__links a{padding:10px 10px;font-size:15px}
+  .nav__phone{display:none}
+}
 @media (max-width:1080px){
   .nav__links a{padding:10px 11px;font-size:15px}
   .nav__phone{display:none}
