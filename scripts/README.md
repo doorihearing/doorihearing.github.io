@@ -58,7 +58,8 @@ python3 scripts/publish_column.py check   # 최신 상태인지 확인 (아니�
 | `columns/index.html` | 칼럼 목록 (최신순, 카테고리 필터, 더 보기) |
 | `columns/posts.json` | 글 목록 데이터 |
 | `index.html` | 메인의 `COLUMNS:PREVIEW` 마커 사이 최신 3편 카드 |
-| `sitemap.xml` | 메인 · `/columns/` · 전체 칼럼 |
+| `sitemap.xml` | 메인 · `/columns/` · `simulator.html` · 전체 칼럼 |
+| `feed.xml` | RSS 2.0 피드 (난청 체험 페이지 + 최신 칼럼 30편, 본문 포함) |
 
 `index.html`은 마커 사이만 바뀌므로 본문 디자인은 건드리지 않습니다.
 
@@ -75,6 +76,19 @@ GitHub Pages가 30~60초 안에 반영합니다. 확인할 주소:
 - <https://doorihearing.github.io/> — 상단 메뉴 `칼럼`, 하단 `보청기 · 난청 칼럼` 미리보기
 - <https://doorihearing.github.io/columns/> — 목록
 - <https://doorihearing.github.io/columns/{slug}.html> — 본문
+
+## 5. RSS · IndexNow
+
+- `feed.xml`은 `publish_column.py build`가 함께 갱신합니다(별도 명령 없음).
+- 키 파일: 저장소 루트 `21d4ccefbf493ad8447fb4e771beaea8.txt` (내용 = 같은 문자열).
+- 발행 URL이 라이브 200으로 확인된 뒤에만 핑합니다.
+
+```bash
+python3 scripts/indexnow_ping.py --urls https://doorihearing.github.io/columns/{slug}.html https://doorihearing.github.io/columns/ --engine all
+```
+
+- 응답 `200`(네이버) / `202`(Bing·글로벌, 수신 확인 중) 둘 다 정상입니다. 429·5xx이면 1회 재시도하고, 계속 실패하면 실패 코드를 보고합니다.
+- `--dry-run`으로 보낼 JSON을 먼저 확인할 수 있습니다.
 
 ## 참고
 
