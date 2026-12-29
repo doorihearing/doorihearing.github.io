@@ -621,6 +621,12 @@ tr.is-pop td:first-child{box-shadow:inset 3px 0 0 var(--gold)}
   .nav__links a{padding:10px 10px;font-size:15px}
   .nav__phone{display:none}
 }
+@media (max-width:1120px){
+  .nav__links{display:none}
+  .nav__cta-desktop{display:none}
+  .nav-toggle{display:flex}
+  .site-header.is-open .mobile-menu{display:block}
+}
 @media (max-width:1080px){
   .nav__links a{padding:10px 11px;font-size:15px}
   .nav__phone{display:none}
